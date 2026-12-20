@@ -4,6 +4,7 @@
 /bin/
 /obj/
 /out/
+/tmp/
 /CMakeFiles/*
 
 # Node.js artifacts from test fixtures/tools
@@ -95,3 +96,7 @@ nohup.out
 /cmake-build-release/
 data/tenants/config_snapshots.sqlite3*
 /docs/.scratch.md.kate-swp
+
+# Additional C++ build/editor outputs
+*.swp
+/cmake-build-*/

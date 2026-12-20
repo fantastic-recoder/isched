@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-11-10",
+  "roles": {"runtime": "isched-runtime", "developer": "isched-devel"},
+  "targets": [
+    {
+      "id": "ubuntu-26.04",
+      "distribution": "ubuntu",
+      "distribution_version": "26.04",
+      "platform": "linux/amd64",
+      "architecture": "x86_64",
+      "native_architecture": "amd64",
+      "package_format": "deb",
+      "generator": "DEB",
+      "dockerfile": "packaging/docker/ubuntu/Dockerfile",
+      "image": "ubuntu:26.04@sha256:157dc3d6e4a3e4f2c68d12df9df9ed6e808b59af6d4c3757b432b4f519916725",
+      "compiler": {
+        "c": "/usr/bin/gcc-15",
+        "cxx": "/usr/bin/g++-15",
+        "version": "15",
+        "libcxx": "libstdc++11",
+        "cppstd": "23"
+      },
+      "os_packages": [
+        "gcc-15", "g++-15", "python3", "python3-venv", "python3-pip",
+        "ca-certificates", "curl", "xz-utils", "git", "make", "pkg-config",
+        "dpkg-dev", "file", "binutils", "autoconf", "automake", "libtool",
+        "perl", "tar", "gzip", "bzip2", "unzip", "zip", "patch"
+      ]
+    },
+    {
+      "id": "fedora-44",
+      "distribution": "fedora",
+      "distribution_version": "44",
+      "platform": "linux/amd64",
+      "architecture": "x86_64",
+      "native_architecture": "x86_64",
+      "package_format": "rpm",
+      "generator": "RPM",
+      "dockerfile": "packaging/docker/fedora/Dockerfile",
+      "image": "fedora:44@sha256:b189269dfee735c54ebcd3b4e43ff2dc0d4a4b07855468970217c9df57968eb0",
+      "compiler": {
+        "c": "/usr/bin/gcc",
+        "cxx": "/usr/bin/g++",
+        "version": "16",
+        "libcxx": "libstdc++11",
+        "cppstd": "23"
+      },
+      "os_packages": [
+        "gcc", "gcc-c++", "python3", "python3-pip", "ca-certificates",
+        "curl", "xz", "git-core", "make", "pkgconf-pkg-config", "rpm-build",
+        "file", "binutils", "autoconf", "automake", "libtool", "perl",
+        "tar", "gzip", "bzip2", "unzip", "zip", "patch", "findutils", "diffutils"
+      ]
+    },
+    {
+      "id": "fedora-45",
+      "distribution": "fedora",
+      "distribution_version": "45",
+      "platform": "linux/amd64",
+      "architecture": "x86_64",
+      "native_architecture": "x86_64",
+      "package_format": "rpm",
+      "generator": "RPM",
+      "dockerfile": "packaging/docker/fedora/Dockerfile",
+      "image": "fedora:45@sha256:53d138f25f6738257c78553d51369b662efc0e0eb1cd1556a2fe0ad5a115be88",
+      "compiler": {
+        "c": "/usr/bin/gcc",
+        "cxx": "/usr/bin/g++",
+        "version": "16",
+        "libcxx": "libstdc++11",
+        "cppstd": "23"
+      },
+      "os_packages": [
+        "gcc", "gcc-c++", "python3", "python3-pip", "ca-certificates",
+        "curl", "xz", "git-core", "make", "pkgconf-pkg-config", "rpm-build",
+        "file", "binutils", "autoconf", "automake", "libtool", "perl",
+        "tar", "gzip", "bzip2", "unzip", "zip", "patch", "findutils", "diffutils"
+      ]
+    }
+  ]
+}
