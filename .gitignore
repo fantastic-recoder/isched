@@ -4,6 +4,7 @@
 /bin/
 /obj/
 /out/
+/tmp/
 /CMakeFiles/*
 
 # Node.js artifacts from test fixtures/tools

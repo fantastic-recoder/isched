@@ -1,7 +1,8 @@
 # Linux native packaging
 
-Spec 014's implementation is in progress. This document does **not** claim that
-packages, clean-install checks, or hosted artifacts have passed.
+Spec 014 is archived under `specs/archive/014-docker-linux-packaging/`. This
+document summarizes the implemented packaging workflow and points to archived
+evidence/checklists for closeout details.
 
 ## Contract and layout
 
@@ -19,11 +20,11 @@ installable `isched-runtime` and `isched-devel` packages. The artifact role for
   external SDK consumer fixtures.
 
 The authoritative requirements are
-[the specification](../specs/014-docker-linux-packaging/spec.md),
-[the implementation tasks](../specs/014-docker-linux-packaging/tasks.md), and
-[the package contract](../specs/014-docker-linux-packaging/contracts/package-artifact-contract.md).
+[the specification](../specs/archive/014-docker-linux-packaging/spec.md),
+[the implementation tasks](../specs/archive/014-docker-linux-packaging/tasks.md), and
+[the package contract](../specs/archive/014-docker-linux-packaging/contracts/package-artifact-contract.md).
 Evidence and unresolved gates live in
-[`checklists/`](../specs/014-docker-linux-packaging/checklists/).
+[`checklists/`](../specs/archive/014-docker-linux-packaging/checklists/).
 
 ## Build, validate, and stage
 

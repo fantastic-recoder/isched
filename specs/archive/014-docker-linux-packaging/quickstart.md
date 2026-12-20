@@ -1,9 +1,9 @@
 # Quickstart: Linux Package Build Validation
 
-**Status**: Implementation reference refreshed 2026-11-10. Both initial target
-build/test/native/runtime/SDK pipelines passed hosted run 42707740390. Artifact
-publication, the additional-target experiment and contributor timing remain
-separate gates; see `checklists/completion-evidence.md`.
+**Status**: Procedure reference refreshed 2026-12-20. Historical pass/fail
+evidence lives in the checklist files; these commands are instructions, not a
+claim that a current checkout has already passed them. Remaining closeout gates
+are tracked in `checklists/completion-evidence.md`.
 
 **Repository root**: `/home/groby/dev/isched`. Commands below run from this
 absolute checkout path; change it explicitly when using a different checkout.

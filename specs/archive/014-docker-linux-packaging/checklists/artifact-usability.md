@@ -1,6 +1,8 @@
 # Contributor artifact selection (SC-005)
 
-Status: pending actual downloadable artifacts and contributor measurements.
+Status: pending actual contributor measurements. Passing-run artifacts are
+available, but no contributor selections or timings were supplied in this
+session; the agent cannot substitute its own selections.
 
 One contributor must use only the workflow run's visible artifact metadata.
 For each requested combination, start a timer, locate/select the artifact,
@@ -15,5 +17,5 @@ no more than 60 seconds. Automated identity/checksum tests do not satisfy this.
 | Fedora 45 runtime | pending | pending | pending | pending |
 | Fedora 45 developer | pending | pending | pending | pending |
 
-Run URL: pending upload-enabled workflow success.
+Passing run URL: https://github.com/fantastic-recoder/isched/actions/runs/43642096052
 Do not pre-fill outcomes or derive human timing from agent/tool execution.

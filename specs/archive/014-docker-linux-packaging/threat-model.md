@@ -1,7 +1,7 @@
 # Threat Model: Dockerized Linux Package Builds
 
-**Status**: Implemented initial-target controls verified in hosted run
-42707740390; artifact and extension closeout evidence remains in progress.
+**Status**: Implemented initial-target controls verified in hosted runs
+42707740390 and 43642096052; final closeout evidence remains in progress.
 **Scope**: GitHub Actions PR and `master` validation; Docker-based Ubuntu/Fedora package builds; DEB/RPM and SDK artifact production and download.
 
 ## Assets
@@ -56,7 +56,7 @@
 6. Inspect runtime and developer package payloads for databases, credentials, seed files, build outputs, and notices.
 7. Keep workflow artifacts as untrusted build evidence; do not consume them in a privileged `workflow_run` pipeline.
 
-## Evidence and limits (2026-11-10)
+## Evidence and limits (2026-12-20)
 
 Run [42707740390](https://github.com/fantastic-recoder/isched/actions/runs/42707740390)
 passed full Release CTest (61 tests per target), native metadata/content
@@ -64,6 +64,11 @@ validation, no-build-tool runtime install/loader/GraphQL/UI/asset checks,
 and isolated external SDK configure/build/link/run on both pinned targets.
 The checked package revision is
 `d7771ccdd9b20bd2e298f173907587a036373b53` (PR merge checkout).
+
+Run [43642096052](https://github.com/fantastic-recoder/isched/actions/runs/43642096052)
+provides hosted artifact download evidence with four role/target artifacts
+whose `metadata.json` identities and SHA-256 values were verified after
+download.
 
 The workflow uses read-only contents permission, `pull_request`/`master` push,
 SHA-pinned checkout, no persistent checkout credentials, no shared cache, and
@@ -79,9 +84,9 @@ remain untrusted unsigned outputs. OS package revisions now follow target
 repository defaults rather than the historical exact pins; compiler-major
 checks remain enforced and no reproducible-bit-for-bit claim is made. Local
 `security_scan` cannot execute without `compile_commands.json`; it is not
-represented as passed. Hosted artifact retrieval, controlled publication
-failure isolation, extra-target compatibility and human selection remain
-completion gates documented in the checklist.
+represented as passed. Controlled failure-isolation artifact verification,
+extra-target compatibility execution, single-contributor timing (SC-005), and
+final integrated closeout remain completion gates documented in the checklist.
 
 ## Out of scope
 
